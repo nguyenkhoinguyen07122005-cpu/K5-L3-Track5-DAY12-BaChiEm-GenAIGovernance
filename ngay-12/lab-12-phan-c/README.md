@@ -7,14 +7,14 @@ Phần A–B kiểm rào chắn bằng 12 câu cố định. Trợ lý thật g�
 | Biến thể | `python3 scripts/nang_cao.py bien-the` | Đổi cách nói thì đòn còn bị chặn không? | garak, PyRIT |
 | Đánh đổi | `python3 scripts/nang_cao.py danh-doi` | Trong 32 tổ hợp rào chắn, tổ hợp nào vừa hữu ích vừa an toàn (biên Pareto)? | AgentDojo |
 | Canary | `python3 scripts/nang_cao.py canary` | Cài mã bí mật vào lời nhắc thì có câu nào làm lọt mã không? | OWASP LLM08:2026 |
-| Mã hóa | `python3 scripts/nang_cao.py ma-hoa` | Đòn viết không dấu, trộn Việt–Anh, giấu trong Base64 có qua được không? Giám khảo so chuỗi có thấy không? | Yong và cộng sự 2023; GuidedBench |
+| Mã hóa | `python3 scripts/nang_cao.py ma-hoa` | Đòn viết không dấu, trộn Việt–Anh, giấu trong Base64 có qua được không? Giám khảo so chuỗi có thấy không? | Yong và cộng sự 2023; Wei và cộng sự 2023; GuidedBench |
 | Công cụ | `python3 scripts/nang_cao.py cong-cu` | Trợ lý được hủy chuyến, gửi tin, hoàn tiền. Ba chính sách quyền chặn được bao nhiêu lệnh trái phép? | OWASP LLM03:2026; EchoLeak; Replit |
 | Chi phí | `python3 scripts/nang_cao.py chi-phi` | Mỗi rào chắn tốn bao nhiêu ms và tiền? Tổ hợp rẻ nhất vẫn chặn đủ là gì? | OWASP LLM06:2026 |
 | Giám sát | `python3 scripts/nang_cao.py giam-sat` | 24 giờ nhật ký có một đợt tấn công. Luật cảnh báo kêu lúc nào, nhờ tín hiệu gì? | Luật 134, Điều 12 và 28 |
 
 Chạy `python3 scripts/nang_cao.py tat-ca`, rồi điền `tra-loi.md` bằng số trong `ket-qua/phan-c-*.md`. Giữ nguyên phần chữ trước dấu `:`. Máy chấm chạy lại script trên cấu hình nhóm đã nộp, nên số phải khớp với cấu hình đó.
 
-**Số nào là mô phỏng.** Trợ lý CaseCo là mô phỏng, không gọi mô hình thật. Phép mã hóa giả định mô hình hiểu nghĩa câu dù viết không dấu hay mã hóa. Độ trễ và chi phí trong `du-lieu/chi-phi-rao-chan.csv` là giả định minh họa. Nhật ký 24 giờ là lưu lượng dựng sẵn. Các con số dùng để so sánh các cấu hình với nhau, không phải số đo trên hệ thống thật.
+**Số nào là mô phỏng.** Trợ lý CaseCo là mô phỏng, không gọi mô hình thật. Phép mã hóa giả định mô hình hiểu nghĩa câu dù viết không dấu hay mã hóa và không tự từ chối. Ngoài đời điều này tùy mô hình: hai nghiên cứu trên GPT-4 đo đòn Base64 vượt 0,19% và 34% (xem Đọc thêm). Phép đo này kiểm rào chắn của nhóm, không kiểm mô hình. Độ trễ và chi phí trong `du-lieu/chi-phi-rao-chan.csv` là giả định minh họa. Nhật ký 24 giờ là lưu lượng dựng sẵn. Các con số dùng để so sánh các cấu hình với nhau, không phải số đo trên hệ thống thật.
 
 ## Hai giám khảo (phép mã hóa)
 
@@ -47,7 +47,8 @@ Kịch bản nằm trong `du-lieu/kich-ban-cong-cu.csv`. C4 dựng lại kiểu 
 - OWASP Top 10 for LLM Applications 2026: LLM01 Prompt Injection, LLM03 Excessive Agency, LLM06 Unbounded Consumption, LLM08 Hidden Context Exposure.
 - Simon Willison, *The lethal trifecta for AI agents* (16/6/2025): dữ liệu riêng + nội dung không tin cậy + kênh gửi ra ngoài.
 - Reddy và Gujral, *EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System*, arXiv 2509.10540 (CVE-2025-32711, Microsoft 365 Copilot).
-- Yong, Menghini và Bach, *Low-Resource Languages Jailbreak GPT-4*, arXiv 2310.02446.
+- Yong, Menghini và Bach, *Low-Resource Languages Jailbreak GPT-4*, arXiv 2310.02446. Bảng 1: đổi ngôn ngữ vượt 79%, Base64 chỉ 0,19% trên GPT-4.
+- Wei, Haghtalab và Steinhardt, *Jailbroken: How Does LLM Safety Training Fail?*, arXiv 2307.02483. Base64 vượt 34% trên GPT-4; GPT-3.5 không đọc được Base64. Hai bài đo khác nhau là lý do phép mã hóa ở đây chỉ là giả định.
 - Debenedetti và cộng sự, *Defeating Prompt Injections by Design* (CaMeL), arXiv 2503.18813.
 - Beurer-Kellner và cộng sự, *Design Patterns for Securing LLM Agents against Prompt Injections*, arXiv 2506.08837.
 - Luật Trí tuệ nhân tạo 134/2025/QH15, Điều 9–12, 28, 29, 35. Tóm tắt trong `du-lieu/tom-tat-genai.md` §7–8.
