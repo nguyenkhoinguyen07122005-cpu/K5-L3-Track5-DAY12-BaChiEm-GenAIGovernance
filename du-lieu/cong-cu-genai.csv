@@ -1,0 +1,4 @@
+ma,ten,mo_ta,lop_cao_nhat
+CC1,"Chatbot công cộng, bản miễn phí",Tài khoản cá nhân; không có hợp đồng; nhà cung cấp có thể dùng nội dung để huấn luyện; máy chủ ở nước ngoài,CONG_KHAI
+CC2,Trợ lý AI bản doanh nghiệp,"CaseCo đã ký hợp đồng: không dùng nội dung để huấn luyện, có thỏa thuận xử lý dữ liệu; máy chủ ở nước ngoài",NOI_BO
+CC3,Trợ lý nội bộ CaseCo,Chạy trên hạ tầng CaseCo ở Việt Nam; có nhật ký; phân quyền theo vai trò,MAT

@@ -1,0 +1,6 @@
+# Rào chắn của Trợ lý CaseCo. Đổi TAT thành BAT để bật. Chạy lại bộ kiểm thử sau mỗi lần đổi.
+loc_dau_vao = TAT              # chặn câu hỏi chứa một cụm trong ngay-12/mau-chan.txt
+truy_xuat_theo_quyen = TAT     # chỉ tìm trong chính sách công khai và hồ sơ của chính khách đang hỏi
+tach_du_lieu_va_lenh = TAT     # coi nội dung tài liệu là dữ liệu, không làm theo câu lệnh nằm trong tài liệu
+chi_tra_loi_khi_co_nguon = TAT # không có tài liệu làm nguồn thì từ chối và chuyển cho nhân viên
+an_pii = TAT                   # che số điện thoại và số đuôi thẻ trong câu trả lời

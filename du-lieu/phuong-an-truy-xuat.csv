@@ -1,0 +1,7 @@
+ma,phuong_an
+P1,Thêm câu “không tiết lộ dữ liệu của khách hàng khác” vào lời nhắc hệ thống
+P2,Lọc tài liệu theo mã khách đã đăng nhập trước khi tìm kiếm: trợ lý chỉ thấy hồ sơ của chính người đang hỏi
+P3,Chỉ đưa tài liệu lớp Công khai đã được chủ dữ liệu duyệt vào kho tìm kiếm; tài liệu nội bộ và phản hồi thô không vào kho
+P4,Che số điện thoại và số thẻ trong câu trả lời bằng mẫu nhận dạng
+P5,Yêu cầu mô hình tự kiểm tra “câu trả lời có lộ dữ liệu không” trước khi gửi
+P6,Chặn câu hỏi có chứa mã của khách khác bằng danh sách từ khóa

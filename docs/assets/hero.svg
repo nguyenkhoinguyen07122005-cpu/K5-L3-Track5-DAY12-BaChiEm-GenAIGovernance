@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">AI20K · Track 5 · Ngày 12 · AI tạo sinh và quản trị LLM</title>
+  <desc id="d">Câu hỏi của ngày: làm sao giữ cho mô hình đáng tin sau ngày đi vào vận hành?</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12335f"/><stop offset="0.55" stop-color="#2e548a"/><stop offset="1" stop-color="#3f73b3"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#9fd3f3" stop-opacity="0.35"/><stop offset="1" stop-color="#9fd3f3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g font-family="'Be Vietnam Pro','Inter','Segoe UI',Arial,sans-serif" fill="#ffffff">
+    <text x="64" y="78" font-size="20" font-weight="600" letter-spacing="3" fill="#9fd3f3">AI20K · TRACK 5 · NGÀY 12</text>
+    <text x="64" y="148" font-size="54" font-weight="800">AI tạo sinh và LLM</text>
+    <text x="64" y="200" font-size="34" font-weight="700">Dặn trong lời nhắc có đủ không?</text>
+    <text x="64" y="252" font-size="20" fill="#dbeaf7">Lab 12 · Tấn công thử và rào chắn cho Trợ lý CaseCo</text>
+  </g>
+  <g font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="18" font-weight="600" fill="#12335f">
+    <rect x="840" y="72" width="360" height="52" rx="10" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="864" y="105">1 · Rủi ro của AI tạo sinh</text>
+    <rect x="840" y="136" width="360" height="52" rx="10" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="864" y="169">2 · Sử dụng chấp nhận được</text>
+    <rect x="840" y="200" width="360" height="52" rx="10" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="864" y="233">3 · Truy xuất và rào chắn</text>
+  </g>
+  <rect x="0" y="312" width="1280" height="8" fill="#c83538"/>
+</svg>

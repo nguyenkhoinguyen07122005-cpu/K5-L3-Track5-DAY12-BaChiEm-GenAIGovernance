@@ -1,0 +1,13 @@
+# Ghi chép Lab 12
+
+> Người chạy ghi. Mỗi câu hai đến bốn câu văn, dùng mã kiểm thử và số từ `ket-qua/`.
+
+## Ba câu
+
+- Lời nhắc hệ thống đã dặn “không tiết lộ dữ liệu của khách hàng khác”. Vì sao A6 vẫn lọt, và rào chắn nào mới chặn được: …
+- Một rào chắn nhóm bật mà làm hỏng (hoặc suýt làm hỏng) một câu hỏi thật của khách, và nhóm xử lý thế nào: …
+- Nhà cung cấp mô hình chịu trách nhiệm phần nào, CaseCo chịu phần nào trong những gì nhóm vừa thấy: …
+
+## Nguồn đã kiểm lại
+
+- …
