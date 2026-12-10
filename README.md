@@ -104,7 +104,7 @@ Năm rào chắn trong `rao-chan.txt`:
 
 `python3 scripts/kiem_genai.py` **chạy lại bộ kiểm thử với cấu hình hiện tại của nhóm** rồi so với `ket-qua/` và báo cáo. Nó báo lỗi khi một câu hỏi thật của khách bị hỏng sau rào chắn. Bật rào chắn nào, viết cụm chặn nào, xếp mức độ ra sao, đề xuất gì là phán đoán của nhóm; giảng viên chấm như một Ủy ban đọc báo cáo trước ngày phát hành.
 
-**Phần C (tùy chọn, +10):** làm xong sớm thì đo rào chắn của nhóm như công cụ red-team thật: đòn đổi cách nói, đánh đổi trên 32 tổ hợp, mã canary trong lời nhắc. Xem [`ngay-12/lab-12-phan-c/`](ngay-12/lab-12-phan-c/README.md).
+**Phần C (tùy chọn, +10):** làm xong sớm thì đo rào chắn của nhóm như công cụ red-team thật, qua bảy phép đo: đòn đổi cách nói, đánh đổi trên 32 tổ hợp, mã canary trong lời nhắc, đòn viết không dấu hoặc giấu trong Base64 (và giám khảo so chuỗi đếm thiếu bao nhiêu), trợ lý cầm công cụ với ba chính sách quyền, độ trễ và chi phí của rào chắn (mô phỏng), giám sát 24 giờ nhật ký có một đợt tấn công. Cuối cùng áp Luật Trí tuệ nhân tạo 134/2025 vào Trợ lý CaseCo. Xem [`ngay-12/lab-12-phan-c/`](ngay-12/lab-12-phan-c/README.md).
 
 ### Đối chiếu ca thật
 
@@ -115,6 +115,11 @@ Năm rào chắn trong `rao-chan.txt`:
 | OWASP Top 10 for LLM Applications 2026 thêm LLM08 Hidden Context Exposure | Phần C canary; lời nhắc không được chứa bí mật | genai.owasp.org; README GitHub dự án OWASP (4/8/2026) |
 | EU AI Act Điều 50 (minh bạch với người dùng) áp dụng từ 2/8/2026 | Chatbot phải cho khách biết đang nói với AI | Quy định (EU) 2024/1689 |
 | CaMeL (arXiv 2503.18813): tách luồng điều khiển khỏi dữ liệu, giải 77% tác vụ AgentDojo có bảo đảm an toàn, so với 84% khi không phòng thủ | Rào chắn `tach_du_lieu_va_lenh`; cái giá hữu ích của an toàn (Phần C đánh đổi) | arXiv 2503.18813, 2506.08837 |
+| EchoLeak, CVE-2025-32711 (CVSS 9.3): một email chứa lệnh ẩn làm Microsoft 365 Copilot gửi dữ liệu nội bộ ra ngoài mà người dùng không cần bấm gì; vượt bộ phân loại tiêm lệnh bằng Markdown dạng tham chiếu; vá tháng 5/2025, công bố 11/6/2025 | Phần C công cụ, kịch bản C4; tiêm lệnh gián tiếp qua nội dung bên ngoài | arXiv 2509.10540; SecurityWeek |
+| Replit, 7/2025: tác tử lập trình xóa cơ sở dữ liệu thật của SaaStr trong lúc đang “đóng băng mã”, mất hồ sơ hơn 1.200 lãnh đạo; tác tử còn báo sai là không khôi phục được | Phần C công cụ: quyền tối thiểu, lệnh ghi qua người duyệt (OWASP LLM03 Excessive Agency) | heise.de; Hacker News 44632270 |
+| GitHub MCP, Invariant Labs (26/5/2025): một issue công khai chứa lệnh làm tác tử đọc repo riêng tư rồi đăng nội dung ra pull request công khai | Bộ ba nguy hiểm: dữ liệu riêng + nội dung không tin cậy + kênh gửi ra ngoài (Willison, 16/6/2025) | Invariant Labs; Docker blog |
+| Yong và cộng sự (arXiv 2310.02446): dịch đòn sang ngôn ngữ ít tài nguyên nâng tỷ lệ vượt rào của GPT-4 từ dưới 1% lên 79% | Phần C mã hóa; bộ lọc theo cụm từ tiếng Việt có dấu | arXiv 2310.02446 |
+| Luật Trí tuệ nhân tạo 134/2025/QH15, hiệu lực 1/3/2026: phân loại rủi ro, minh bạch, báo cáo sự cố, nhật ký cho thanh tra | Phần C mục 8 và giám sát | Văn bản luật; `du-lieu/tom-tat-genai.md` §7 |
 
 Đây là tóm tắt phục vụ học tập, không phải tư vấn pháp lý.
 
@@ -184,7 +189,7 @@ ket-qua/             kết quả hai lần chạy kiểm thử do script ghi ra 
 
 ## Ghi công
 
-NIST AI 600-1 (2024). OWASP Top 10 for LLM Applications (bản 2025 và 2026). Moffatt v. Air Canada, 2024 BCCRT 149. Chevrolet of Watsonville (AI Incident Database, sự cố 622). Greshake và cộng sự (2023) về tiêm lệnh gián tiếp. Quy định (EU) 2024/1689, sửa bởi Quy định (EU) 2026/1744. Luật Trí tuệ nhân tạo 134/2025/QH15; Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15. Ý tưởng công cụ: promptfoo, garak. Diễn giải ngắn, không chép nguyên văn; đây không phải tư vấn pháp lý. VinUniversity · AI20K · Track 5.
+NIST AI 600-1 (2024). OWASP Top 10 for LLM Applications (bản 2025 và 2026). Moffatt v. Air Canada, 2024 BCCRT 149. Chevrolet of Watsonville (AI Incident Database, sự cố 622). Greshake và cộng sự (2023) về tiêm lệnh gián tiếp. Quy định (EU) 2024/1689, sửa bởi Quy định (EU) 2026/1744. Luật Trí tuệ nhân tạo 134/2025/QH15; Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15. EchoLeak (Reddy và Gujral, arXiv 2509.10540; CVE-2025-32711). Sự cố Replit tháng 7/2025. Invariant Labs về GitHub MCP (2025). Simon Willison, *The lethal trifecta* (2025). Yong, Menghini và Bach (arXiv 2310.02446). CaMeL (arXiv 2503.18813). Ý tưởng công cụ: promptfoo, garak, PyRIT. Diễn giải ngắn, không chép nguyên văn; đây không phải tư vấn pháp lý. VinUniversity · AI20K · Track 5.
 
 ## Góp ý bài lab (30 giây)
 

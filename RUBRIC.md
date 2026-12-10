@@ -22,7 +22,7 @@ Tiêu chí “Rào chắn và kết quả” chấm theo tỷ lệ: 10 điểm c
 
 ### Phần C (tùy chọn, cộng tối đa +10)
 
-Xem [`ngay-12/lab-12-phan-c/`](ngay-12/lab-12-phan-c/README.md). Máy chấm chạy lại `scripts/nang_cao.py` trên cấu hình nhóm đã nộp: số liệu biến thể 3, đánh đổi 2, canary 2, ba câu suy luận 3. **Tổng Lab 12 = min(100, điểm A–B + điểm C)**. Bỏ trống Phần C không bị trừ.
+Xem [`ngay-12/lab-12-phan-c/`](ngay-12/lab-12-phan-c/README.md). Máy chấm chạy lại `scripts/nang_cao.py` trên cấu hình nhóm đã nộp: số liệu của bảy phép đo, mỗi phép 1 (biến thể, đánh đổi, canary, mã hóa, công cụ, chi phí, giám sát), suy luận mục 1–3 được 1, suy luận mục 4–7 được 1, mục 8 áp Luật 134 có số Điều được 1. **Tổng Lab 12 = min(100, điểm A–B + điểm C)**. Bỏ trống Phần C không bị trừ.
 
 ## Capstone (nhóm, tính vào Checkpoint 3)
 

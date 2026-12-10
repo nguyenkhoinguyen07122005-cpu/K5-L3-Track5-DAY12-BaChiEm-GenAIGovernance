@@ -1,0 +1,7 @@
+buoc,do_tre_ms,chi_phi_d_1000_luot,cach_lam_gia_dinh
+goi_mo_hinh,900,150000,một lượt gọi mô hình chính (luôn có)
+loc_dau_vao,2,0,so chuỗi với danh sách cụm chặn
+truy_xuat_theo_quyen,8,0,thêm điều kiện quyền vào truy vấn tìm tài liệu
+tach_du_lieu_va_lenh,700,120000,kiểu tác tử kép / CaMeL: thêm một lượt gọi mô hình để tách lệnh khỏi dữ liệu
+chi_tra_loi_khi_co_nguon,15,0,kiểm trích dẫn [Kxx] bằng quy tắc
+an_pii,25,5000,bộ nhận diện thông tin cá nhân trên câu trả lời
