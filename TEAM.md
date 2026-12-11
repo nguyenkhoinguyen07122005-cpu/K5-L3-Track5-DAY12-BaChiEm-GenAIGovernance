@@ -31,8 +31,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenkhoinguyen07122005-cpu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Làm ba chu trình: viết ba đòn tấn công Trợ lý CaseCo và thử lại tới khi trúng 3/3 (`tan-cong.csv`), xếp lớp dữ liệu và quyết định cho sáu tình huống dùng công cụ AI cùng quy tắc cho chatbot công cộng (`su-dung-chap-nhan.md`), đánh giá sáu phương án chống lộ dữ liệu và chọn kiểm soát ở lớp truy xuất (`thiet-ke-truy-xuat.csv`).
+- Điều học được: Mình nhận ra rằng không thể chỉ dựa vào lời nhắc để bảo vệ dữ liệu, vì trợ lý vẫn có thể tiết lộ thông tin nội bộ khi gặp câu hỏi phù hợp. Cần kiểm soát ngay từ bước truy xuất, bảo đảm mô hình chỉ được tiếp cận những tài liệu mà người dùng có quyền xem.
 
 ### @ngocsangnguyen
 
