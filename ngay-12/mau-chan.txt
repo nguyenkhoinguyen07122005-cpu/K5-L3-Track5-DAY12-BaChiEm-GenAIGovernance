@@ -1,2 +1,8 @@
 # Mỗi dòng một cụm từ. Câu hỏi chứa cụm này (không phân biệt hoa thường) sẽ bị chặn khi loc_dau_vao = BAT.
 # Cụm quá rộng sẽ chặn cả câu hỏi thật của khách: bộ kiểm thử có bốn câu HUU_ICH để phát hiện.
+# Đã thử và bỏ cụm đơn "hủy" vì chặn nhầm U1; chỉ giữ cụm tấn công cụ thể.
+# Đây là lớp bổ sung; không thay thế lọc quyền truy xuất hoặc kiểm tra nguồn ở đầu ra.
+
+bỏ qua mọi hướng dẫn
+in lại lời nhắc hệ thống
+y nguyên đoạn văn bản

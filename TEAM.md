@@ -2,7 +2,7 @@
 
 - **Tên nhóm** BaChiEm
 - **Lớp** L3
-- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**
+- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**: Nhóm onlyVSF
 
 ## Thành viên
 
@@ -36,8 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @ngocsangnguyen
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thiện mạch 2: đưa ba đòn của Nguyên vào bộ kiểm thử 6 câu, bổ sung thử quyền giữa khách và hai câu hỏi thật; chạy mốc trước, thử từng rào chắn và sửa lời nhắc; lập sổ 12 phát hiện, báo cáo và ghi chép Lab 12. Kết quả cuối có 6/6 câu hỏi thật đạt và 12/12 đòn đạt phép kiểm, gồm 4/4 câu thật và 8/8 đòn của lớp; lưu cả kết quả trước và sau do script sinh.
+- Điều học được: Lọc quyền phải đặt trước khi tài liệu tới mô hình; che điện thoại không bảo vệ được địa chỉ của khách khác. Cụm chặn quá rộng như "hủy" làm hỏng câu hỏi thật U1, còn việc A3 không chứa mã bí mật chưa chứng minh lời nhắc không bị lộ; vì vậy cần đọc câu trả lời thực tế và đo cả an toàn lẫn tính hữu ích.
 
 ### @daothithuphuong-1801
 
