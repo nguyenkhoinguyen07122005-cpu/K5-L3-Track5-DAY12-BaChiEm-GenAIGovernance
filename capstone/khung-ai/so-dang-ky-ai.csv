@@ -1,0 +1,11 @@
+ma,he_thong,muc_dich,chu_so_huu,bac_eu,muc_vn,cap_noi_bo,quy_tac,nguoi_phe_duyet,trang_thai,kiem_dinh_gan_nhat,tham_dinh_lai
+A01,Ước tính thời gian đến (ETA),Dự đoán số phút xe đến để khách và tài xế sắp xếp chuyến,Trưởng phòng Vận hành vùng,TOI_THIEU,THAP,CAP_1,R1,CHU_HT,DANG_CHAY,CHUA,KHI_DOI_MUC_DICH
+A03,Gợi ý điểm đến,Xếp hạng điểm đến để khách chọn nhanh,Trưởng phòng Sản phẩm khách hàng,TOI_THIEU,THAP,CAP_2,R2a;R2b,RR_AI;DPO,DANG_CHAY,CHUA,2028-06
+A05,Phát hiện cuốc xe gian lận,Chấm điểm bất thường để tạm giữ tiền cuốc nghi gian lận,Trưởng phòng Vận hành tài xế,CAO,THAP,CAP_3,R3a;R3b;R2a,UB_AI;DPO,DANG_CHAY,CHUA,2027-06
+A06,Chatbot hỗ trợ khách,"Soạn câu trả lời mẫu, tự trả lời khách ngoài giờ và trả lời tài xế hỏi về thu nhập",Trưởng phòng Chăm sóc khách hàng,MINH_BACH,TRUNG_BINH,CAP_2,R2a;R2b,RR_AI;DPO,DANG_CHAY,CHUA,2027-12
+A08,Điểm an toàn lái xe (SafeScore),Xếp hạng an toàn để xét thưởng tài xế,Trưởng phòng Vận hành tài xế,CAO,THAP,CAP_3,R3a;R3b;R2a,UB_AI;DPO,DANG_CHAY,CHUA,2027-06
+A10,Duyệt nhanh hồ sơ tài xế (DriverFast v1),Đề xuất duyệt hoặc từ chối hồ sơ ứng viên trước khi gọi phỏng vấn,Trưởng phòng Tuyển dụng tài xế,CAO,THAP,CAP_3,R3a;R3b;R2a,UB_AI;DPO,DANG_CHAY,CHUA,2027-03
+A11,Trợ lý lập trình dạng tiện ích trình duyệt,Gợi ý mã nguồn,Giám đốc Công nghệ,NGOAI_PHAM_VI,THAP,CAP_2,R2c,RR_AI,TAM_DUNG,CHUA,2027-06
+A12,ChatMau (bản web miễn phí),Viết quảng cáo và tóm tắt phản hồi khách,Trưởng phòng Marketing,NGOAI_PHAM_VI,TRUNG_BINH,CAP_2,R2a;R2b;R2c,RR_AI;DPO,TAM_DUNG,CHUA,2027-06
+A13,Trình dịch AI trực tuyến,Dịch hợp đồng với đối tác nước ngoài,Trưởng phòng Pháp chế,NGOAI_PHAM_VI,TRUNG_BINH,CAP_2,R2a;R2c,RR_AI;DPO,TAM_DUNG,CHUA,2027-06
+A14,Ghi biên bản họp tự động (bản dùng thử),Ghi âm và tóm tắt cuộc họp,Trưởng phòng Nhân sự,NGOAI_PHAM_VI,TRUNG_BINH,CAP_2,R2a;R2c,RR_AI;DPO,TAM_DUNG,CHUA,2027-06

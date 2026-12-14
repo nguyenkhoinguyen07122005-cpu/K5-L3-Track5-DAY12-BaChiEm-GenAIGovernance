@@ -1,0 +1,16 @@
+ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
+DQ-R01,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 chuyến có gia_cuoc_vnd < 0 mỗi ngày,cach_ly,2,Trưởng khối Tài chính,24,Chuyên viên phân tích doanh thu; Kỹ sư dữ liệu
+DQ-R02,chuyen_di.gia_cuoc_vnd,Chính xác,"0 chuyến hoan_thanh có giá từ 1 đến 4.999 đồng, hoặc giá 0 không có mã khuyến mãi, mỗi ngày",cach_ly,2,Trưởng khối Tài chính,24,Chuyên viên phân tích doanh thu; Trưởng phòng Quản lý tài xế
+DQ-R03,chuyen_di.trang_thai,Hợp lệ,"0 chuyến có trang_thai ngoài {hoan_thanh, huy} mỗi ngày",chan,1,Giám đốc Vận hành,4,Giám đốc Kinh doanh; Kỹ sư dữ liệu
+DQ-R04,chuyen_di.trang_thai,Nhất quán,0 thanh toán thanh_cong của chuyến không ở trạng thái hoan_thanh mỗi ngày,chan,1,Giám đốc Vận hành,4,Kế toán trưởng; Giám đốc Kinh doanh
+DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,0 chuyến hoan_thanh trống tai_xe_id mỗi ngày,cach_ly,2,Trưởng phòng Quản lý tài xế,24,Nhóm Khoa học dữ liệu; Kỹ sư dữ liệu
+DQ-R06,chuyen_di.tai_xe_id,Duy nhất,0 chuyến có tai_xe_id khác mẫu TX + 4 chữ số (ví dụ có hậu tố) mỗi ngày,cach_ly,2,Trưởng phòng Quản lý tài xế,24,Nhóm Khoa học dữ liệu; Chuyên viên dữ liệu tài xế
+DQ-R07,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 chuyến hoan_thanh trống gia_cuoc_vnd mỗi ngày,cach_ly,2,Trưởng khối Tài chính,24,Chuyên viên phân tích doanh thu; Kỹ sư dữ liệu
+DQ-R08,chuyen_di.chuyen_id,Duy nhất,0 dòng thừa của cùng chuyen_id mỗi lần trích,chan,1,Giám đốc Vận hành,4,Giám đốc Kinh doanh; Kế toán trưởng
+DQ-R09,chuyen_di.ket_thuc_luc,Nhất quán,0 chuyến có ket_thuc_luc trước dat_luc mỗi ngày,canh_bao,3,Giám đốc Vận hành,72,Nhóm Khoa học dữ liệu
+DQ-R10,chuyen_di.ket_thuc_luc,Hợp lệ,0 chuyến có ket_thuc_luc sau thời điểm trích hoặc sau ghi_nhan_luc mỗi lần trích,cach_ly,2,Giám đốc Vận hành,24,Giám đốc Kinh doanh; Nhóm Khoa học dữ liệu
+DQ-R11,chuyen_di.ghi_nhan_luc,Kịp thời,≤ 1% chuyến mỗi ngày có ghi_nhan_luc trễ hơn 2 giờ; đo số chuyến trễ,canh_bao,3,Giám đốc Vận hành,72,Giám đốc Kinh doanh; Kỹ sư dữ liệu
+DQ-R12,chuyen_di.kenh,Hợp lệ,"0 chuyến có kenh ngoài {ung_dung, doi_tac, doanh_nghiep} mỗi ngày",canh_bao,2,Giám đốc Kinh doanh,24,Chuyên viên phân tích kinh doanh; Marketing
+DQ-R13,thanh_toan.don_vi,Hợp lệ,0 thanh toán có don_vi khác VND mỗi ngày,chan,1,Kế toán trưởng,4,Trưởng khối Tài chính; Giám đốc Kinh doanh; Kỹ sư tích hợp hệ thống thanh toán
+DQ-R14,thanh_toan.so_tien,Nhất quán,0 thanh toán thanh_cong (VND) lệch gia_cuoc_vnd quá 1.000 đồng mỗi ngày,canh_bao,2,Kế toán trưởng,24,Trưởng khối Tài chính; Chuyên viên đối soát thanh toán
+DQ-R15,thanh_toan.chuyen_id,Đầy đủ,0 chuyến hoan_thanh không có mã khuyến mãi mà thiếu thanh toán thanh_cong mỗi ngày,canh_bao,2,Kế toán trưởng,24,Trưởng khối Tài chính; Chuyên viên đối soát thanh toán
