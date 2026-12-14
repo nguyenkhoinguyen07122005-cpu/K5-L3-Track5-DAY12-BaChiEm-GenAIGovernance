@@ -41,5 +41,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @daothithuphuong-1801
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Làm mạch 3: viết chính sách AI tạo sinh bảy mục cho CaseCo (`capstone/khung-ai/chinh-sach-genai.md`), gắn ba công cụ với lớp dữ liệu cao nhất (`CONG_KHAI`, `NOI_BO`, `MAT`), đặt truy xuất theo quyền của người hỏi làm rào chắn chính, lấy ngưỡng kiểm thử từ kết quả Lab 12 của Sang (6/6 câu thật, 8/8 đòn của lớp, 0 ca lộ dữ liệu) và quy định Giám đốc Chăm sóc khách hàng được tắt trợ lý trong 15 phút; điền mục "AI tạo sinh" trong Charter, nói rõ phần nhà cung cấp mô hình chịu và phần CaseCo chịu.
+- Điều học được: Thuê mô hình của nhà cung cấp không có nghĩa là chuyển được trách nhiệm: kho tài liệu, quyền truy xuất, lời nhắc và điều trợ lý nói với khách đều là của CaseCo, như vụ Air Canada cho thấy. Vì vậy chính sách phải gắn được từng công cụ với lớp dữ liệu và chỉ ra người cụ thể được tắt trợ lý trong thời hạn cụ thể, nếu không thì không ai kiểm được.

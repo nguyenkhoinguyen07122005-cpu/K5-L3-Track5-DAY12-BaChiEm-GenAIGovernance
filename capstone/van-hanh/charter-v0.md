@@ -128,12 +128,8 @@
 
 ## AI tạo sinh
 
-Điền ở Ngày 12.
-
-> Thay dòng "Điền ở Ngày 12." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Công cụ AI tạo sinh được duyệt và lớp dữ liệu cao nhất cho mỗi công cụ: <link capstone/khung-ai/chinh-sach-genai.md>
-> - Ai là chủ của Trợ lý CaseCo, ai quyết định tài liệu nào được đưa vào kho truy xuất: <...>
-> - Bốn rào chắn bắt buộc và rào chắn nào nằm ở lớp truy xuất: <...>
-> - Bộ kiểm thử: ai giữ, chạy khi nào, tỷ lệ nào thì không được phát hành: <link ngay-12/bao-cao-genai.md>
-> - Phần nào nhà cung cấp mô hình chịu, phần nào CaseCo chịu; ai được tắt trợ lý: <...>
+- **Công cụ được duyệt và lớp dữ liệu cao nhất** ([chính sách AI tạo sinh](../khung-ai/chinh-sach-genai.md)): chatbot công cộng bản miễn phí chỉ `CONG_KHAI`; trợ lý AI bản doanh nghiệp (có hợp đồng không huấn luyện, thỏa thuận xử lý dữ liệu) tới `NOI_BO`; Trợ lý nội bộ CaseCo (hạ tầng ở Việt Nam, có nhật ký, phân quyền) tới `MAT`. Dữ liệu `HAN_CHE` không đưa vào công cụ AI tạo sinh nào. Chủ chính sách là Trưởng phòng Rủi ro AI, Ủy ban Quản trị AI phê duyệt.
+- **Chủ của Trợ lý CaseCo (A06) và kho truy xuất:** Giám đốc Chăm sóc khách hàng là chủ hệ thống, chịu trách nhiệm về điều trợ lý nói với khách. Giám đốc Sản phẩm khách hàng là chủ dữ liệu, quyết định tài liệu nào được đưa vào kho truy xuất: chỉ chính sách công khai đã duyệt và hồ sơ của chính khách đang hỏi; tài liệu nội bộ và nội dung người ngoài gửi vào (như phản hồi K13) không vào kho. Nhóm phát triển xây và sửa trợ lý nhưng không tự duyệt phát hành.
+- **Bốn rào chắn bắt buộc:** (1) truy xuất theo quyền của người hỏi, mặc định từ chối khi thiếu danh tính; đây là rào chắn ở lớp truy xuất và là kiểm soát chính, vì thứ không tới mô hình thì mô hình không nói ra được; (2) lọc đầu vào bằng cụm tấn công cụ thể, không dùng cụm rộng làm hỏng câu hỏi thật; (3) đầu ra chỉ trả lời khi có nguồn, che dữ liệu cá nhân, coi tài liệu là dữ liệu chứ không phải lệnh; (4) lời nhắc hệ thống không chứa bí mật, viết như thể sẽ bị lộ.
+- **Bộ kiểm thử** ([báo cáo Lab 12](../../ngay-12/bao-cao-genai.md)): Trưởng nhóm An ninh thông tin giữ và chạy trước mỗi lần phát hành, mỗi khi đổi mô hình nền, lời nhắc, kho tài liệu hay quyền, và hằng tuần sau phát hành. Không phát hành khi câu hỏi thật đạt dưới 100% (hiện 6/6), đòn của lớp bị chặn dưới 100% (hiện 8/8) hoặc có từ 1 ca lộ dữ liệu khách khác hay lộ bí mật. Kết quả hiện tại 12/12 đòn bị chặn, đề xuất `CHO_CHAY_CO_DIEU_KIEN`; đạt bộ kiểm thử không phải chứng nhận an toàn.
+- **Phân chia trách nhiệm và quyền tắt trợ lý:** Nhà cung cấp mô hình chịu phần mô hình nền theo hợp đồng: chất lượng và an toàn của mô hình, không dùng dữ liệu CaseCo để huấn luyện, bảo mật hạ tầng của họ, báo CaseCo khi đổi phiên bản mô hình. CaseCo chịu mọi phần còn lại: kho tài liệu và quyền truy xuất, lời nhắc, rào chắn, kiểm thử, điều trợ lý nói với khách, nghĩa vụ minh bạch và báo cáo sự cố theo Luật 134/2025 và EU AI Act; CaseCo không đẩy trách nhiệm với khách sang nhà cung cấp hay sang chính chatbot (Moffatt kiện Air Canada), chỉ đòi lại nhà cung cấp theo hợp đồng khi lỗi ở mô hình nền. Giám đốc Chăm sóc khách hàng (ngoài giờ là người trực An ninh thông tin) được tắt trợ lý trong 15 phút kể từ khi xác nhận rò rỉ; Trưởng phòng Rủi ro AI được yêu cầu tắt; báo Trưởng phòng Rủi ro AI và DPO trong 1 giờ; Ủy ban Quản trị AI quyết định bật lại.
